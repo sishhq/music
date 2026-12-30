@@ -1,4 +1,3 @@
-<p align="center">
 # Sish Music
 
 <p align="center">

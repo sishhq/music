@@ -29,7 +29,7 @@ Sish Music aims to make listening to music feel effortless, with a clean interfa
 ---
 
 <p align="center">
-  **Sish Music**
+  Sish Music
   <br/>
   Made for the love of music.
 </p>
